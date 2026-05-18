@@ -1,23 +1,19 @@
 # Pharmacy Management System
 
-### Mini Project for Database Management Systems (18CSC303J)
+Mini Project for Database Management Systems ( 72313566F)
 
-Members:
-- Aditi Mittal (RA1911003010226)
-- Anweasha Saha (RA1911003010235)
-- Vijay Ravichander (RA1911003010239)
+Vasundhara Suryawanshi
 
-## PROBLEM STATEMENT
-- In this era of growing demands of pharmaceutical and chemical products for health and medicine; every medical store, be it a small of medium sized businesses are running rampant towards efficient store management and rapid revenue computation. 
-- Instead of using the conventional style of paper-based records and documentation, electronic methods are preferred for stock maintenance, automatic updation of records while billing and reliable electronic documentation.
-- The software would reduce daily effort wage and labour numbers. Crushing numbers can now be left to the system.
+# Problem Statement
 
-## OBJECTIVE
-- The aim of this project is to develop a software for the effective management of the database of a pharmaceutical store.
-- It would improve the accuracy and enhance safety and efficiency in the pharmaceutical store.
-- This system will help the pharmacist to maintain the records of the medicines, handle user and admin details, check and renew the validity of the medicines and orders placed by the customer.
+In today’s rapidly growing pharmaceutical industry, efficient management of medical stores is essential. Traditional paper-based record keeping is time-consuming and error-prone. This project provides a digital solution for inventory management, billing, and record maintenance using electronic methods to improve efficiency and accuracy.
 
+# Objective
 
+The objective of this project is to develop a Pharmacy Management System that helps manage medicine records, billing, stock updates, user/admin details, and medicine validity efficiently while reducing manual effort and improving reliability.
+
+Export response as a Word file
+Export response as a PDF file
 ## ER DIAGRAM
 <img src="https://github.com/Aditimittal2809/Pharmacy_Management_System/blob/main/images/dbms-4.jpeg" width=700><br>
 
